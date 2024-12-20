@@ -16,3 +16,6 @@ on partira de cette structure, quitte à la modifier ultérieurement. Il doit ma
 ** convention sur les valeurs *, v1-v2, Mx
 ** contraintes sur le nom des fichiers, et sur le nom des Ids
 
+### Prochaine réunion
+Le 9/01/2025 à 16:30
+
