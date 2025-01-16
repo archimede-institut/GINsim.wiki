@@ -3,6 +3,7 @@ Pedro, Dominique, Laurent, Denis, Claudine
 # Documentation GINsim
 C'est un projet github, Pedro y travaille et le rendra accessible dès que possible. La page de documentation est générée sur https://ginsim.github.io/doc/
 Il faudra organiser une mini formation pour ceux qui travailleront sur la doc
+
 à suivre donc...
 
 # Code
