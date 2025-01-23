@@ -4,7 +4,7 @@ Welcome to the GINsim wiki!
 Nos réunions hebdomadaires
 
 # Table of Content
-*...
+
 
 
 * [1-‐-Réunion-du-19‐09‐24](1-‐-Réunion-du-19‐09‐24)
